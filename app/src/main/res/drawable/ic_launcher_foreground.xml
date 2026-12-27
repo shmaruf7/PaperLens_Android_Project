@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon foreground: a page with scan corner brackets. 108x108 canvas, safe zone 66dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- page -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M42,34 L60,34 L68,42 L68,74 L42,74 Z" />
+    <!-- folded corner -->
+    <path
+        android:fillColor="#FFB9C8F2"
+        android:pathData="M60,34 L68,42 L60,42 Z" />
+    <!-- text lines -->
+    <path
+        android:fillColor="#FF1747C4"
+        android:pathData="M47,49 L63,49 L63,51.5 L47,51.5 Z M47,55 L63,55 L63,57.5 L47,57.5 Z M47,61 L58,61 L58,63.5 L47,63.5 Z" />
+    <!-- scan brackets -->
+    <path
+        android:strokeColor="#FFFFD54F"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M33,38 L33,30 L41,30 M67,30 L75,30 L75,38 M75,70 L75,78 L67,78 M41,78 L33,78 L33,70" />
+</vector>
