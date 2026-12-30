@@ -87,12 +87,18 @@ The free tier has limits per minute and per day.
 
 ## Build from source
 
-**Android Studio:** clone the repository, choose **File > Open**, select the folder, wait for the Gradle sync, then use **Build > Build APK(s)**.
+**Android Studio:** clone the repository, choose **File > Open**, select the `PaperLens` folder, wait for the Gradle sync, then use **Build > Build APK(s)** (or **Build > Generate App Bundles or APKs > Generate APKs**).
 
 **Command line**, with JDK 17 or 21 and the Android SDK:
 
 ```sh
 ./gradlew testDebugUnitTest assembleDebug
+```
+
+On Windows PowerShell:
+
+```powershell
+.\gradlew.bat testDebugUnitTest assembleDebug
 ```
 
 The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. GitHub Actions also builds one after every push.
